@@ -1,0 +1,79 @@
+{
+ "surahs": {
+  "26": {
+   "gate1_contiguity": {
+    "ok": true,
+    "max_gap_or_overlap_s": 0.0,
+    "span": [
+     12.95,
+     1907.4698
+    ]
+   },
+   "gate2_duration": {
+    "ok": true,
+    "files_total_s": 1894.534,
+    "span_s": 1894.52,
+    "diff_s": 0.014
+   },
+   "gate3_istiaadha": {
+    "ok": null
+   },
+   "gate4_sadaq": {
+    "ok": null
+   },
+   "gate5_text": {
+    "ok": true,
+    "files": 228,
+    "expected_files": 228,
+    "missing": [],
+    "extra": [],
+    "cut_defects": [],
+    "asr_artifacts": [
+     "026029",
+     "026037",
+     "026069",
+     "026161",
+     "026192",
+     "026205",
+     "026212",
+     "026218"
+    ],
+    "min_recall": 0.571
+   },
+   "gate6_size": {
+    "ok": true,
+    "zero_byte": []
+   },
+   "spec_level": {
+    "ok": true,
+    "worst_lufs": -19.05,
+    "max_lufs": -18.94,
+    "max_tp": -7.64,
+    "clipped_total": 0
+   },
+   "continuous_cuts": [
+    [
+     "026001",
+     "026002",
+     16.935
+    ],
+    [
+     "026045",
+     "026046",
+     470.674
+    ],
+    [
+     "026092",
+     "026093",
+     853.201
+    ],
+    [
+     "026218",
+     "026219",
+     1812.006
+    ]
+   ],
+   "all_pass": true
+  }
+ }
+}
